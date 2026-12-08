@@ -1,0 +1,47 @@
+name: Render 3D shot
+on:
+  workflow_dispatch:
+    inputs:
+      script:
+        description: "Blender script in studio/"
+        required: true
+        default: "shot_test.py"
+      engine:
+        description: "CYCLES or EEVEE"
+        required: true
+        default: "CYCLES"
+      name:
+        description: "Output name"
+        required: true
+        default: "test"
+permissions:
+  contents: write
+concurrency: render-${{ inputs.name }}
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: studio
+      - name: Install Blender 4.2 LTS
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq xvfb libxi6 libxkbcommon0 libxrender1 libgl1 libegl1 libsm6 ffmpeg >/dev/null
+          curl -sL https://download.blender.org/release/Blender4.2/blender-4.2.3-linux-x64.tar.xz | tar -xJ -C /opt
+          /opt/blender-4.2.3-linux-x64/blender --version | head -1
+          nproc
+      - name: Render
+        run: |
+          start=$(date +%s)
+          xvfb-run -a -s "-screen 0 1280x1024x24" /opt/blender-4.2.3-linux-x64/blender -b --python studio/${{ inputs.script }} -- /tmp/out/f_ ${{ inputs.engine }} 2>&1 | grep -E "Fra:|Error|Traceback|Saved" | tail -n 40
+          echo "render seconds: $(( $(date +%s) - start ))"
+          ls /tmp/out | wc -l
+          ffmpeg -v error -y -framerate 24 -i /tmp/out/f_%04d.jpg -c:v libx264 -crf 20 -pix_fmt yuv420p /tmp/${{ inputs.name }}.mp4
+      - name: Save to the renders branch
+        run: |
+          git config user.name "render-bot"; git config user.email "render-bot@users.noreply.github.com"
+          mkdir -p /tmp/keep && cp /tmp/${{ inputs.name }}.mp4 /tmp/keep/
+          git fetch -q origin renders && git switch -q renders || git switch -q --orphan renders
+          git rm -rq --cached . 2>/dev/null || true; rm -rf studio
+          cp /tmp/keep/*.mp4 . && git add ${{ inputs.name }}.mp4 && git commit -qm "render ${{ inputs.name }}" && git push -q origin HEAD:renders
