@@ -4,6 +4,10 @@ from mathutils import Vector
 argv = sys.argv[sys.argv.index('--') + 1:] if '--' in sys.argv else []
 OUT = argv[0] if argv else '/tmp/out/'
 ENGINE = argv[1] if len(argv) > 1 else 'CYCLES'
+FA = int(argv[2]) if len(argv) > 2 else 0
+FB = int(argv[3]) if len(argv) > 3 else 0
+FAST = ENGINE == 'FAST'
+if FAST: ENGINE = 'CYCLES'
 FPS, SECS = 24, 5
 bpy.ops.wm.read_factory_settings(use_empty=True)
 sc = bpy.context.scene
@@ -12,7 +16,9 @@ sc.render.resolution_x, sc.render.resolution_y = 720, 1280
 sc.render.image_settings.file_format = 'JPEG'; sc.render.image_settings.quality = 92
 sc.render.filepath = OUT
 if ENGINE == 'CYCLES':
-    sc.render.engine = 'CYCLES'; sc.cycles.device = 'CPU'; sc.cycles.samples = 24; sc.cycles.use_denoising = True
+    sc.render.engine = 'CYCLES'; sc.cycles.device = 'CPU'; sc.cycles.samples = 12 if FAST else 24; sc.cycles.use_denoising = True
+    sc.cycles.use_adaptive_sampling = True; sc.render.use_persistent_data = True
+    if FAST: sc.render.resolution_percentage = 75
     sc.cycles.max_bounces = 4; sc.cycles.volume_bounces = 0
 else:
     sc.render.engine = 'BLENDER_EEVEE_NEXT'; sc.eevee.taa_render_samples = 32
@@ -65,7 +71,7 @@ fogm = bpy.data.materials.new('fog'); fogm.use_nodes = True; nt = fogm.node_tree
 nt.nodes.remove(nt.nodes['Principled BSDF']); vs = nt.nodes.new('ShaderNodeVolumeScatter')
 vs.inputs['Density'].default_value = 0.035; vs.inputs['Color'].default_value = (0.6, 0.7, 0.9, 1)
 nt.links.new(vs.outputs[0], nt.nodes['Material Output'].inputs['Volume'])
-fog = box('fog', (0, 10, 6), (40, 60, 12), fogm)
+fog = None if FAST else box('fog', (0, 10, 6), (40, 60, 12), fogm)
 
 # ---------- street ----------
 road = mat('road', (0.02, 0.022, 0.026), rough=0.18)
@@ -180,4 +186,6 @@ for f, (cp, tp) in {1: ((-1.8, 1.0, 1.4), (1.6, 7.5, 1.6)), FPS * SECS: ((-0.6, 
     cam.location = cp; tgt.location = tp
     cam.keyframe_insert('location', frame=f); tgt.keyframe_insert('location', frame=f)
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
+if FA: sc.frame_start = FA
+if FB: sc.frame_end = FB
 bpy.ops.render.render(animation=True)
