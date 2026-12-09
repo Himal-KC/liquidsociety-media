@@ -2,7 +2,7 @@ name: Meta post (Instagram + Facebook)
 on:
   push:
     branches: [main]
-    paths: ["queue/*.json"]
+    paths: ["queue/[0-9]*.json"]
   workflow_dispatch:
 permissions:
   contents: write
@@ -19,6 +19,7 @@ jobs:
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
         run: python3 tools/meta_post.py
       - name: Save results
+        if: always()
         run: |
           git config user.name "meta-poster"; git config user.email "meta-poster@users.noreply.github.com"
           git add -A queue

@@ -53,12 +53,17 @@ def fb_post(j):
     return r.get("post_id") or vid
 
 def main():
-    jobs = sorted(glob.glob("queue/*.json"))
+    jobs = sorted(glob.glob("queue/[0-9]*.json"))
     if not jobs: print("nothing queued"); return
     os.makedirs("queue/log", exist_ok=True); os.makedirs("queue/done", exist_ok=True)
     for p in jobs:
         j = json.load(open(p)); name = os.path.basename(p); res = {"job": name, "at": time.strftime("%Y-%m-%d %H:%M:%SZ", time.gmtime())}
-        if j["type"] == "check":
+        if j["type"] == "list":
+            try:
+                res["reels"] = get(f"{PAGE}/video_reels", fields="id,description,created_time", limit=5).get("data", [])
+                res["stories"] = get(f"{PAGE}/stories").get("data", [])[:5]
+            except Exception as e: res["err"] = str(e)
+        elif j["type"] == "check":
             for k, f in (("page", lambda: get(PAGE, fields="name,id")), ("ig", lambda: get(IG, fields="username,followers_count")),
                          ("token", lambda: get("debug_token", input_token=TOK).get("data", {}))):
                 try:

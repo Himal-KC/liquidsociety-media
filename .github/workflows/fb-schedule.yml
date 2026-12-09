@@ -19,6 +19,7 @@ jobs:
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
         run: python3 tools/fb_scheduler.py
       - name: Save progress
+        if: always()
         run: |
           git config user.name "meta-poster"; git config user.email "meta-poster@users.noreply.github.com"
           git add queue/fb_done.txt queue/fb_log.txt 2>/dev/null || true
