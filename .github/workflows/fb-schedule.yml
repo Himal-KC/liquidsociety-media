@@ -1,0 +1,25 @@
+name: Facebook schedule
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: fb-schedule
+  cancel-in-progress: false
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Post due Facebook items
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+        run: python3 tools/fb_scheduler.py
+      - name: Save progress
+        run: |
+          git config user.name "meta-poster"; git config user.email "meta-poster@users.noreply.github.com"
+          git add queue/fb_done.txt queue/fb_log.txt 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "FB schedule progress [skip ci]" && (git push || (git pull --rebase && git push)))
