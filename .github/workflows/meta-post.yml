@@ -1,0 +1,25 @@
+name: Meta post (Instagram + Facebook)
+on:
+  push:
+    branches: [main]
+    paths: ["queue/*.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: meta-post
+  cancel-in-progress: false
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Post queued jobs
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+        run: python3 tools/meta_post.py
+      - name: Save results
+        run: |
+          git config user.name "meta-poster"; git config user.email "meta-poster@users.noreply.github.com"
+          git add -A queue
+          git diff --cached --quiet || (git commit -m "Meta post results [skip ci]" && (git push || (git pull --rebase && git push)))
