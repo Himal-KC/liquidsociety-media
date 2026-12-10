@@ -5,22 +5,25 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: fb-schedule
   cancel-in-progress: false
 jobs:
   post:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
-      - name: Post due Facebook items
+      - name: Post due Facebook items (loops ~5.5h)
         env:
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
-        run: python3 tools/fb_scheduler.py
-      - name: Save progress
+        run: bash tools/fb_loop.sh
+      - name: Restart myself
         if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          git config user.name "meta-poster"; git config user.email "meta-poster@users.noreply.github.com"
-          git add queue/fb_done.txt queue/fb_log.txt 2>/dev/null || true
-          git diff --cached --quiet || (git commit -m "FB schedule progress [skip ci]" && (git push || (git pull --rebase && git push)))
+          left=$(python3 -c "import json,datetime as d;S=json.load(open('queue/fb_schedule.json'));n=d.datetime.utcnow().strftime('%Y-%m-%dT%H:%MZ');print(sum(1 for x in S if x['at']>n))")
+          echo "items left: $left"
+          if [ "$left" -gt 0 ]; then gh workflow run fb-schedule.yml --ref main; fi
