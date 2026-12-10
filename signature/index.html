@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Liquid Society email signature</title><meta name="robots" content="noindex">
+<style>
+body{font-family:Arial,Helvetica,sans-serif;background:#f4f1ec;color:#222;margin:0;padding:32px 16px}
+.wrap{max-width:720px;margin:0 auto}
+h1{font-family:Georgia,serif;font-weight:normal;margin:0 0 6px}
+.box{background:#fff;border:1px solid #e3dccf;border-radius:12px;padding:28px;margin:18px 0}
+button{background:#c9a35c;color:#1a140c;border:0;border-radius:999px;padding:12px 24px;font-weight:bold;font-size:15px;cursor:pointer}
+#ok{color:#2e7d32;font-weight:bold;margin-left:12px;display:none}
+ol{line-height:1.8;padding-left:20px}
+</style></head><body><div class="wrap">
+<h1>Your email signature</h1>
+<p>Click <b>Copy signature</b>, then paste it into Gmail (steps below).</p>
+<div class="box"><div id="sig">
+<table cellpadding="0" cellspacing="0" border="0" style="font-family:Arial,Helvetica,sans-serif;color:#222222;border-collapse:collapse">
+ <tr>
+  <td valign="top" style="padding:0 16px 0 0"><a href="https://liquidsociety.co/#about"><img src="https://himal-kc.github.io/liquidsociety-media/signature/photo.png" width="84" height="84" alt="Himal KC" style="display:block;border:0;border-radius:42px"></a></td>
+  <td valign="top" style="border-left:2px solid #c9a35c;padding:0 0 0 16px">
+   <div style="font-family:Georgia,'Times New Roman',serif;font-size:19px;font-weight:bold;color:#1a1a1a;line-height:24px">Himal KC</div>
+   <div style="font-size:13px;color:#a8823c;font-weight:bold;letter-spacing:1px;line-height:20px">FOUNDER · LIQUID SOCIETY</div>
+   <div style="font-size:13px;line-height:21px;color:#444444;padding-top:6px">
+    <a href="https://liquidsociety.co" style="color:#444444;text-decoration:none">🌐 liquidsociety.co</a><br>
+    <a href="mailto:helloliquidsociety@gmail.com" style="color:#444444;text-decoration:none">✉️ helloliquidsociety@gmail.com</a>
+   </div>
+   <div style="font-size:13px;line-height:22px;padding-top:4px">
+    <a href="https://www.instagram.com/liquidsociety.co/" style="color:#a8823c;text-decoration:none;font-weight:bold">Instagram</a>
+    <span style="color:#c9a35c"> · </span>
+    <a href="https://www.facebook.com/profile.php?id=61590455442906" style="color:#a8823c;text-decoration:none;font-weight:bold">Facebook</a>
+    <span style="color:#c9a35c"> · </span>
+    <a href="https://www.linkedin.com/in/kchimal" style="color:#a8823c;text-decoration:none;font-weight:bold">LinkedIn</a>
+   </div>
+  </td>
+ </tr>
+ <tr><td colspan="2" style="padding:14px 0 0 0"><a href="https://liquidsociety.co"><img src="https://himal-kc.github.io/liquidsociety-media/signature/banner.jpg" width="480" height="120" alt="Liquid Society: 1,630 cocktail &amp; mocktail recipes" style="display:block;border:0;border-radius:8px;max-width:100%;height:auto"></a></td></tr>
+</table>
+</div></div>
+<p><button id="copy">Copy signature</button><span id="ok">Copied ✓</span></p>
+<div class="box"><b>Add it to Gmail (on a computer):</b>
+<ol>
+<li>Open Gmail → click the ⚙️ gear (top right) → <b>See all settings</b>.</li>
+<li>On the <b>General</b> tab, scroll to <b>Signature</b> → <b>Create new</b> → name it <i>Liquid Society</i>.</li>
+<li>Click in the big box and press <b>Ctrl+V</b> to paste.</li>
+<li>Under <b>Signature defaults</b>, pick <i>Liquid Society</i> for <b>new emails</b> and <b>reply/forward</b>.</li>
+<li>Scroll to the bottom and click <b>Save Changes</b>.</li>
+</ol></div>
+</div>
+<script>
+document.getElementById('copy').onclick=async()=>{
+ const el=document.getElementById('sig');
+ try{await navigator.clipboard.write([new ClipboardItem({'text/html':new Blob([el.innerHTML],{type:'text/html'}),'text/plain':new Blob([el.innerText],{type:'text/plain'})})])}
+ catch(e){const r=document.createRange();r.selectNodeContents(el);const s=getSelection();s.removeAllRanges();s.addRange(r);document.execCommand('copy');s.removeAllRanges()}
+ document.getElementById('ok').style.display='inline';
+};
+</script></body></html>
