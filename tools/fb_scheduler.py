@@ -20,14 +20,14 @@ for x in S:
     if x["at"] >= IG_FROM and x.get("ig", True): jobs.append(("ig", x["id"] + "@ig"))
     for plat, key in jobs:
         if key in done: continue
-        if now - at > timedelta(hours=3):
+        if now - at > timedelta(hours=7):
             res = "SKIP too late"
         else:
             j = {"type": x["type"], "url": x["url"], "caption": x.get("caption", "")}
             if x["type"] == "reel": j["cover"] = BASE + f"covers/{x['slug']}.jpg"
             try: res = M.fb_post(j) if plat == "fb" else M.ig_post(j)
             except Exception as e: res = f"ERR {e}"
-        if str(res).startswith("ERR") and now - at < timedelta(hours=2):
+        if str(res).startswith("ERR") and now - at < timedelta(hours=6):
             print(key, res, "(will retry next run)"); continue
         done.add(key); log.append(f"{now:%Y-%m-%d %H:%M}Z {plat.upper()} {x['id']} -> {res}")
         print(log[-1])
