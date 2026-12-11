@@ -15,7 +15,7 @@ jobs:
     timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
-      - name: Post due Facebook items (loops ~5.5h)
+      - name: Post due Facebook items (loops ~55 min)
         env:
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
         run: bash tools/fb_loop.sh

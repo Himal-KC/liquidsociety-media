@@ -1,7 +1,7 @@
 #!/bin/bash
-# Keep checking the Facebook schedule every 5 min for ~5h30m, saving progress after each run.
+# Keep checking the schedule every 5 min for ~55 min (then restart, which also reloads the key), saving progress after each run.
 git config user.name "meta-poster"; git config user.email "meta-poster@users.noreply.github.com"
-end=$(( $(date +%s) + 19800 ))
+end=$(( $(date +%s) + 3300 ))
 while [ $(date +%s) -lt $end ]; do
   git pull -q --rebase || true
   python3 tools/fb_scheduler.py
