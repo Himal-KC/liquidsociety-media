@@ -1,0 +1,7 @@
+{
+ "job": "5-check.json",
+ "at": "2026-12-11 05:49:46Z",
+ "page": "ERR HTTP 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AEP_ZDlFxZr0Drkaf4JQRpW\"}}",
+ "ig": "ERR HTTP 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":460,\"fbtrace_id\":\"APWL7rYmKoC4nlaur-e_EL7\"}}",
+ "token": "ERR HTTP 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"Atju7fMvOzdiIaS8Nx1JzFM\"}}"
+}
