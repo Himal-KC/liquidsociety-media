@@ -1,0 +1,7 @@
+{
+ "job": "8-check.json",
+ "at": "2026-12-11 12:43:14Z",
+ "page": "ERR HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 11-Dec-26 00:00:00 PST. The current time is Friday, 11-Dec-26 04:43:14 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":463,\"fbtrace_id\":\"An7aBKZ1ke2bL9-8mhrPMt2\"}}",
+ "ig": "ERR HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 11-Dec-26 00:00:00 PST. The current time is Friday, 11-Dec-26 04:43:14 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AoEmk8dzBPIVvFYF2_uDsxn\"}}",
+ "token": "ERR HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 11-Dec-26 00:00:00 PST. The current time is Friday, 11-Dec-26 04:43:14 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":463,\"fbtrace_id\":\"AkGgVsUOtlSfYLBm9UO62hm\"}}"
+}
