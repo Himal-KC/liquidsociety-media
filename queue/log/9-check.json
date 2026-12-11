@@ -1,0 +1,28 @@
+{
+ "job": "9-check.json",
+ "at": "2026-12-11 12:45:57Z",
+ "page": {
+  "name": "Liquid Society",
+  "id": "1229604473559180"
+ },
+ "ig": {
+  "id": "17841466273403051",
+  "followers_count": 927,
+  "username": "liquidsociety.co"
+ },
+ "token": {
+  "type": "PAGE",
+  "is_valid": true,
+  "expires_at": 0,
+  "data_access_expires_at": 1804768549,
+  "scopes": [
+   "pages_show_list",
+   "business_management",
+   "instagram_basic",
+   "instagram_content_publish",
+   "pages_read_engagement",
+   "pages_manage_posts",
+   "public_profile"
+  ]
+ }
+}
