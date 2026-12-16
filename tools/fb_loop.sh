@@ -6,7 +6,8 @@ while [ $(date +%s) -lt $end ]; do
   git pull -q --rebase || true
   python3 tools/fb_scheduler.py
   python3 tools/cleanup_media.py
-  git add queue/fb_done.txt queue/fb_log.txt 2>/dev/null || true
+  python3 tools/daily_stats.py || true
+  git add queue/fb_done.txt queue/fb_log.txt queue/daily 2>/dev/null || true
   if ! git diff --cached --quiet; then git add -A reels stories; git commit -qm "FB schedule progress"; git push -q || (git pull -q --rebase && git push -q); fi
   sleep 300
 done
