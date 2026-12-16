@@ -63,6 +63,29 @@ def main():
                 res["reels"] = get(f"{PAGE}/video_reels", fields="id,description,created_time", limit=5).get("data", [])
                 res["stories"] = get(f"{PAGE}/stories").get("data", [])[:5]
             except Exception as e: res["err"] = str(e)
+        elif j["type"] == "stats":
+            def safe(f):
+                try: return f()
+                except Exception as e: return f"ERR {e}"[:300]
+            res["ig_account"] = safe(lambda: get(IG, fields="username,followers_count,follows_count,media_count"))
+            media=[]; url=f"{IG}/media"; after=None
+            for _ in range(6):
+                q=dict(fields="id,caption,media_type,media_product_type,timestamp,like_count,comments_count,permalink", limit=50)
+                if after: q["after"]=after
+                r=safe(lambda: get(f"{IG}/media", **q))
+                if isinstance(r,str): res["media_err"]=r; break
+                media+=r.get("data",[]); after=r.get("paging",{}).get("cursors",{}).get("after")
+                if not r.get("paging",{}).get("next"): break
+            for m in media:
+                m["caption"]=(m.get("caption") or "")[:80]
+                mt="views,reach,saved,shares,total_interactions" if m.get("media_product_type")=="REELS" else "reach,saved,shares,total_interactions"
+                m["ins"]=safe(lambda: {d["name"]:d["values"][0]["value"] for d in get(f"{m['id']}/insights", metric=mt).get("data",[])})
+            res["media"]=media
+            res["stories"]=safe(lambda: get(f"{IG}/stories", fields="id,timestamp,media_type").get("data",[]))
+            res["ig_insights"]=safe(lambda: get(f"{IG}/insights", metric="reach,follower_count", period="day"))
+            res["fb_page"]=safe(lambda: get(PAGE, fields="name,followers_count,fan_count"))
+            res["fb_reels"]=safe(lambda: get(f"{PAGE}/video_reels", fields="id,description,created_time,likes.summary(true),comments.summary(true)", limit=50).get("data",[]))
+            res["token_scopes"]=safe(lambda: get("debug_token", input_token=TOK).get("data",{}).get("scopes"))
         elif j["type"] == "check":
             for k, f in (("page", lambda: get(PAGE, fields="name,id")), ("ig", lambda: get(IG, fields="username,followers_count")),
                          ("token", lambda: get("debug_token", input_token=TOK).get("data", {}))):
