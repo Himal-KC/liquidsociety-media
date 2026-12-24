@@ -1,0 +1,21 @@
+{
+ "lines": [
+  "Eggnog espresso martini.",
+  "Fill your shaker with ice.",
+  "Add thirty mils of vodka,",
+  "twenty of advocaat,",
+  "fifteen of coffee liqueur,",
+  "and thirty of fresh espresso.",
+  "Now seal it up and give it a really good shake.",
+  "Strain it into a chilled glass.",
+  "Finish with a little grated nutmeg.",
+  "Merry Christmas! Cheers!"
+ ],
+ "engines": [
+  {
+   "engine": "edge",
+   "voice": "en-AU-WilliamMultilingualNeural",
+   "tag": "william"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "lines": [
+  "Espresso martini.",
+  "Fill your shaker with ice.",
+  "Add fifty mils of vodka,",
+  "twenty mils of coffee liqueur,",
+  "and thirty mils of fresh espresso.",
+  "Now seal it up and give it a really good shake.",
+  "Pop the cap off and strain it into a chilled martini glass.",
+  "Top it with three coffee beans.",
+  "Enjoy, and cheers!"
+ ],
+ "engines": [
+  {
+   "engine": "edge",
+   "voice": "en-AU-WilliamMultilingualNeural",
+   "tag": "william"
+  }
+ ]
+}

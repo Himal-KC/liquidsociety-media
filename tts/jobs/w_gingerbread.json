@@ -1,0 +1,21 @@
+{
+ "lines": [
+  "Gingerbread martini.",
+  "Fill your shaker with ice.",
+  "Add forty mils of vanilla vodka,",
+  "thirty mils of Irish cream,",
+  "ten mils of ginger syrup,",
+  "and a splash of cinnamon syrup.",
+  "Now seal it up and give it a really good shake.",
+  "Strain it into a chilled martini glass.",
+  "Finish with a dusting of nutmeg.",
+  "Merry Christmas! Cheers!"
+ ],
+ "engines": [
+  {
+   "engine": "edge",
+   "voice": "en-AU-WilliamMultilingualNeural",
+   "tag": "william"
+  }
+ ]
+}

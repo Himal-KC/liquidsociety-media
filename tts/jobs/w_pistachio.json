@@ -1,0 +1,21 @@
+{
+ "lines": [
+  "Pistachio espresso martini.",
+  "Fill your shaker with ice.",
+  "Add forty mils of vodka,",
+  "twenty of coffee liqueur,",
+  "thirty of fresh espresso,",
+  "and ten of pistachio syrup.",
+  "Now seal it up and give it a really good shake.",
+  "Strain it into a chilled martini glass.",
+  "Finish with crushed pistachios.",
+  "Enjoy, and cheers!"
+ ],
+ "engines": [
+  {
+   "engine": "edge",
+   "voice": "en-AU-WilliamMultilingualNeural",
+   "tag": "william"
+  }
+ ]
+}

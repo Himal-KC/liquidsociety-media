@@ -1,0 +1,22 @@
+{
+ "lines": [
+  "Pavlova martini. Australia's favourite Christmas dessert, in a glass.",
+  "Fill your shaker with ice.",
+  "Add forty mils of vanilla vodka,",
+  "fifteen of passionfruit liqueur,",
+  "fifteen of passionfruit pulp,",
+  "fifteen of strawberry pur\u00e9e,",
+  "and twenty of cream.",
+  "Now seal it up and give it a really good shake.",
+  "Strain it into a chilled martini glass.",
+  "Top it with fresh berries.",
+  "Merry Christmas! Cheers!"
+ ],
+ "engines": [
+  {
+   "engine": "edge",
+   "voice": "en-AU-WilliamMultilingualNeural",
+   "tag": "william"
+  }
+ ]
+}
