@@ -11,8 +11,14 @@ for eng in job['engines']:
             import edge_tts
             async def go():
                 for i, t in enumerate(lines):
-                    c = edge_tts.Communicate(t, voice, rate=eng.get('rate', '+0%'), pitch=eng.get('pitch', '+0Hz'))
-                    await c.save(f"{d}/{i}.mp3")
+                    for attempt in range(6):
+                        try:
+                            c = edge_tts.Communicate(t, voice, rate=eng.get('rate', '+0%'), pitch=eng.get('pitch', '+0Hz'))
+                            await c.save(f"{d}/{i}.mp3"); break
+                        except Exception as e:
+                            print('retry', i, attempt, repr(e)[:80]); await asyncio.sleep(4 + attempt * 4)
+                    else:
+                        raise RuntimeError(f'line {i} failed')
             asyncio.run(go())
             for i in range(len(lines)):
                 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f"{d}/{i}.mp3", '-ar', '24000', '-ac', '1', f"{d}/{i}.wav"], check=True); os.remove(f"{d}/{i}.mp3")
