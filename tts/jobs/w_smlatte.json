@@ -1,0 +1,18 @@
+{
+ "lines": [
+  "Strawberry matcha latte. The caf\u00e9 drink everyone's ordering right now.",
+  "Start with forty-five mils of strawberry pur\u00e9e,",
+  "fill the glass with ice,",
+  "pour in a hundred and fifty mils of cold milk,",
+  "then slowly pour sixty mils of whisked matcha on top.",
+  "Add a fresh strawberry and a straw.",
+  "Stir, sip, and enjoy!"
+ ],
+ "engines": [
+  {
+   "engine": "edge",
+   "voice": "en-AU-WilliamMultilingualNeural",
+   "tag": "william"
+  }
+ ]
+}

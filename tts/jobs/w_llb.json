@@ -1,0 +1,18 @@
+{
+ "lines": [
+  "Lemon, lime and bitters. Australia's favourite pub drink.",
+  "Fill a tall glass with ice.",
+  "Add twenty mils of lime cordial,",
+  "top it up with a hundred and eighty mils of lemonade,",
+  "and give it four good dashes of bitters.",
+  "Finish with a lime wedge and a straw.",
+  "Enjoy, and cheers!"
+ ],
+ "engines": [
+  {
+   "engine": "edge",
+   "voice": "en-AU-WilliamMultilingualNeural",
+   "tag": "william"
+  }
+ ]
+}
