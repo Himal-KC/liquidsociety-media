@@ -1,0 +1,18 @@
+{
+ "lines": [
+  "The Blue Lagoon. The bluest drink you'll ever make.",
+  "Fill a tall glass with ice.",
+  "Pour in forty mils of vodka,",
+  "add twenty mils of blue curaçao,",
+  "then top it with a hundred and twenty mils of lemonade.",
+  "Garnish with a lemon wheel and a straw.",
+  "Bright, sweet, and so easy. Cheers!"
+ ],
+ "engines": [
+  {
+   "engine": "edge",
+   "voice": "en-AU-WilliamMultilingualNeural",
+   "tag": "william"
+  }
+ ]
+}

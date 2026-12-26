@@ -1,0 +1,19 @@
+{
+ "lines": [
+  "Watermelon lemonade. The ultimate summer cooler.",
+  "Fill a tall glass with ice.",
+  "Pour in ninety mils of fresh watermelon juice,",
+  "twenty-five mils of lemon juice,",
+  "and fifteen mils of sugar syrup.",
+  "Top up with sixty mils of chilled water.",
+  "Add a watermelon wedge and a straw.",
+  "Sweet, fresh, and perfect for a hot day. Cheers!"
+ ],
+ "engines": [
+  {
+   "engine": "edge",
+   "voice": "en-AU-WilliamMultilingualNeural",
+   "tag": "william"
+  }
+ ]
+}

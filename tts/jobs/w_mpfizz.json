@@ -1,0 +1,19 @@
+{
+ "lines": [
+  "Mango passionfruit fizz. Aussie summer in a glass.",
+  "Fill a tall glass with ice.",
+  "Pour in sixty mils of mango juice,",
+  "fifteen mils of passionfruit pulp,",
+  "and a splash of fresh lime.",
+  "Top it with ninety mils of soda water.",
+  "Finish with half a passionfruit and a straw.",
+  "Cheers to summer!"
+ ],
+ "engines": [
+  {
+   "engine": "edge",
+   "voice": "en-AU-WilliamMultilingualNeural",
+   "tag": "william"
+  }
+ ]
+}
