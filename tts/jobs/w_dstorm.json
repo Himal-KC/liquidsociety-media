@@ -1,0 +1,18 @@
+{
+ "lines": [
+  "The Dark and Stormy. The drink every Aussie barbie needs.",
+  "Fill a tall glass with ice.",
+  "Pour in a hundred and twenty mils of ginger beer,",
+  "add ten mils of fresh lime,",
+  "then slowly float sixty mils of dark rum on top.",
+  "Finish with a lime wedge and a straw.",
+  "Watch that storm roll in. Cheers!"
+ ],
+ "engines": [
+  {
+   "engine": "edge",
+   "voice": "en-AU-WilliamMultilingualNeural",
+   "tag": "william"
+  }
+ ]
+}

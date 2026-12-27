@@ -1,0 +1,19 @@
+{
+ "lines": [
+  "Pink lemonade. Aussie summer's prettiest drink.",
+  "Fill a tall glass with ice.",
+  "Pour in thirty mils of fresh lemon juice,",
+  "twenty-five mils of sugar syrup,",
+  "and thirty mils of cranberry juice.",
+  "Top up with a hundred and twenty mils of chilled water.",
+  "Add a lemon wheel and a pink straw.",
+  "Sweet, sharp, and so pretty. Cheers!"
+ ],
+ "engines": [
+  {
+   "engine": "edge",
+   "voice": "en-AU-WilliamMultilingualNeural",
+   "tag": "william"
+  }
+ ]
+}

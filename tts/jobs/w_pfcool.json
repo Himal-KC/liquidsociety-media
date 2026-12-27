@@ -1,0 +1,19 @@
+{
+ "lines": [
+  "Passionfruit cooler. Straight from the backyard vine.",
+  "Fill a tall glass with ice.",
+  "Add thirty mils of passionfruit pulp,",
+  "fifteen mils of fresh lime,",
+  "and fifteen mils of sugar syrup.",
+  "Top it with a hundred and twenty mils of soda water.",
+  "Finish with half a passionfruit and a straw.",
+  "Tangy, fizzy, and pure Aussie summer. Cheers!"
+ ],
+ "engines": [
+  {
+   "engine": "edge",
+   "voice": "en-AU-WilliamMultilingualNeural",
+   "tag": "william"
+  }
+ ]
+}
