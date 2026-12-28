@@ -1,0 +1,19 @@
+{
+ "lines": [
+  "Strawberry lemonade. The Aussie summer lemonade upgrade.",
+  "Fill a tall glass with ice.",
+  "Start with forty-five mils of strawberry purée,",
+  "thirty mils of fresh lemon juice,",
+  "and twenty-five mils of sugar syrup.",
+  "Top up with a hundred and twenty mils of chilled water.",
+  "Add a fresh strawberry and a straw.",
+  "Sweet, fresh, and so easy. Cheers!"
+ ],
+ "engines": [
+  {
+   "engine": "edge",
+   "voice": "en-AU-WilliamMultilingualNeural",
+   "tag": "william"
+  }
+ ]
+}

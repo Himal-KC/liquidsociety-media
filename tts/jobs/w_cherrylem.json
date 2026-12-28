@@ -1,0 +1,19 @@
+{
+ "lines": [
+  "Cherry lemonade. Aussie cherry season in a glass.",
+  "Fill a tall glass with ice.",
+  "Pour in sixty mils of cherry juice,",
+  "twenty-five mils of lemon juice,",
+  "and fifteen mils of sugar syrup.",
+  "Top it with ninety mils of soda water.",
+  "Finish with two cherries and a straw.",
+  "Sweet, tart, and so refreshing. Cheers!"
+ ],
+ "engines": [
+  {
+   "engine": "edge",
+   "voice": "en-AU-WilliamMultilingualNeural",
+   "tag": "william"
+  }
+ ]
+}
