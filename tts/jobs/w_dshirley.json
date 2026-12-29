@@ -1,0 +1,18 @@
+{
+ "lines": [
+  "The Dirty Shirley. The New Year's Eve drink everyone's ordering.",
+  "Fill a tall glass with ice.",
+  "Pour in forty-five mils of vodka,",
+  "top it with a hundred and fifty mils of lemonade,",
+  "then fifteen mils of grenadine, and watch it sink.",
+  "Finish with two cherries and a straw.",
+  "Happy New Year! Cheers!"
+ ],
+ "engines": [
+  {
+   "engine": "edge",
+   "voice": "en-AU-WilliamMultilingualNeural",
+   "tag": "william"
+  }
+ ]
+}

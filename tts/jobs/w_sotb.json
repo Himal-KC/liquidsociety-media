@@ -1,0 +1,19 @@
+{
+ "lines": [
+  "Sex on the Beach. The New Year's Eve party classic.",
+  "Fill a tall glass with ice.",
+  "Pour in forty mils of vodka,",
+  "twenty mils of peach schnapps,",
+  "and sixty mils of orange juice.",
+  "Now slowly pour sixty mils of cranberry, and watch the sunset.",
+  "Finish with an orange slice and a straw.",
+  "Party starts now. Cheers!"
+ ],
+ "engines": [
+  {
+   "engine": "edge",
+   "voice": "en-AU-WilliamMultilingualNeural",
+   "tag": "william"
+  }
+ ]
+}

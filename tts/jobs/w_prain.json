@@ -1,0 +1,19 @@
+{
+ "lines": [
+  "Purple rain. Fireworks in a glass.",
+  "Fill a tall glass with ice.",
+  "Pour in thirty mils of vodka,",
+  "fifteen mils of blue curaçao,",
+  "and a hundred and twenty mils of lemonade.",
+  "Now pour fifteen mils of grenadine, and watch it turn purple.",
+  "Finish with a lemon wheel and a straw.",
+  "Happy New Year! Cheers!"
+ ],
+ "engines": [
+  {
+   "engine": "edge",
+   "voice": "en-AU-WilliamMultilingualNeural",
+   "tag": "william"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "lines": [
+  "Vodka pink lemonade. Your New Year's Eve day-drink, sorted.",
+  "Fill a tall glass with ice.",
+  "Pour in forty-five mils of vodka,",
+  "thirty mils of cranberry juice,",
+  "twenty mils of lemon juice,",
+  "and fifteen mils of sugar syrup.",
+  "Top it with ninety mils of soda water.",
+  "Add a lemon wheel and a pink straw.",
+  "Happy New Year's Eve. Cheers!"
+ ],
+ "engines": [
+  {
+   "engine": "edge",
+   "voice": "en-AU-WilliamMultilingualNeural",
+   "tag": "william"
+  }
+ ]
+}

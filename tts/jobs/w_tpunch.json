@@ -1,0 +1,20 @@
+{
+ "lines": [
+  "Tropical punch. The New Year's Eve punch for the whole crew.",
+  "Fill a tall glass with ice.",
+  "Pour in sixty mils of pineapple juice,",
+  "sixty mils of orange juice,",
+  "and fifteen mils of passionfruit.",
+  "Add a splash of soda,",
+  "then pour ten mils of grenadine, and watch it sink.",
+  "Finish with an orange slice and a straw.",
+  "Bring on New Year's Eve. Cheers!"
+ ],
+ "engines": [
+  {
+   "engine": "edge",
+   "voice": "en-AU-WilliamMultilingualNeural",
+   "tag": "william"
+  }
+ ]
+}
