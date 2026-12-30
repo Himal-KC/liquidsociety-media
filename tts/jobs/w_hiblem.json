@@ -1,0 +1,18 @@
+{
+ "lines": [
+  "Hibiscus lemonade. The glow-up drink for the new year.",
+  "Fill a tall glass with ice.",
+  "Start with twenty-five mils of fresh lemon juice,",
+  "twenty mils of sugar syrup,",
+  "then top it with a hundred and twenty mils of chilled hibiscus tea.",
+  "Add a lemon wheel and a pink straw.",
+  "Fresh start, fresh drink. Cheers!"
+ ],
+ "engines": [
+  {
+   "engine": "edge",
+   "voice": "en-AU-WilliamMultilingualNeural",
+   "tag": "william"
+  }
+ ]
+}

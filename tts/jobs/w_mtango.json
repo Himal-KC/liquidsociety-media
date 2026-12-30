@@ -1,0 +1,18 @@
+{
+ "lines": [
+  "Mango tango. Your new favourite mocktail for the new year.",
+  "Fill a tall glass with ice.",
+  "Pour in ninety mils of mango juice,",
+  "add fifteen mils of fresh lime,",
+  "and top it with sixty mils of soda water.",
+  "Finish with a lime wedge and a straw.",
+  "Three ingredients, so much summer. Cheers!"
+ ],
+ "engines": [
+  {
+   "engine": "edge",
+   "voice": "en-AU-WilliamMultilingualNeural",
+   "tag": "william"
+  }
+ ]
+}

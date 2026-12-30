@@ -1,0 +1,19 @@
+{
+ "lines": [
+  "The Virgin Mary. Your New Year's Day hangover fix.",
+  "Fill a tall glass with ice.",
+  "Pour in a hundred and twenty mils of tomato juice,",
+  "add fifteen mils of fresh lemon juice,",
+  "four dashes of Worcestershire sauce,",
+  "and two dashes of hot sauce.",
+  "Stir it, then add a lemon wedge and a straw.",
+  "Happy New Year. Feel better, and cheers!"
+ ],
+ "engines": [
+  {
+   "engine": "edge",
+   "voice": "en-AU-WilliamMultilingualNeural",
+   "tag": "william"
+  }
+ ]
+}
