@@ -1,0 +1,17 @@
+{
+ "lines": [
+  "The Fuzzy Navel. The two-ingredient Aussie summer cocktail.",
+  "Fill a tall glass with ice.",
+  "Pour in forty-five mils of peach schnapps,",
+  "then top it with a hundred and twenty mils of orange juice.",
+  "Give it a stir, and add an orange slice and a straw.",
+  "Two ingredients, zero effort. Cheers!"
+ ],
+ "engines": [
+  {
+   "engine": "edge",
+   "voice": "en-AU-WilliamMultilingualNeural",
+   "tag": "william"
+  }
+ ]
+}

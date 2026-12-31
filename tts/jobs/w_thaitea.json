@@ -1,0 +1,18 @@
+{
+ "lines": [
+  "Thai iced tea. The café drink with the best pour.",
+  "Fill a tall glass with ice.",
+  "Pour in a hundred and fifty mils of chilled Thai tea,",
+  "stir in thirty mils of condensed milk,",
+  "then slowly pour thirty mils of milk on top, and watch it swirl.",
+  "Add a straw, and stir when you're ready.",
+  "Creamy, sweet, and so pretty. Cheers!"
+ ],
+ "engines": [
+  {
+   "engine": "edge",
+   "voice": "en-AU-WilliamMultilingualNeural",
+   "tag": "william"
+  }
+ ]
+}

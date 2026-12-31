@@ -1,0 +1,19 @@
+{
+ "lines": [
+  "Peach iced tea. Aussie summer's favourite iced tea, made at home.",
+  "Fill a tall glass with ice.",
+  "Start with thirty mils of peach purée,",
+  "fifteen mils of lemon juice,",
+  "and ten mils of sugar syrup.",
+  "Top it with a hundred and fifty mils of chilled black tea.",
+  "Stir, then add a lemon wheel and a straw.",
+  "So much better than the bottle. Cheers!"
+ ],
+ "engines": [
+  {
+   "engine": "edge",
+   "voice": "en-AU-WilliamMultilingualNeural",
+   "tag": "william"
+  }
+ ]
+}
