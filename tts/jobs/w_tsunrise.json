@@ -1,0 +1,18 @@
+{
+ "lines": [
+  "The Tequila Sunrise. The original summer sunset cocktail.",
+  "Fill a tall glass with ice.",
+  "Pour in forty-five mils of tequila,",
+  "then ninety mils of orange juice.",
+  "Now slowly pour fifteen mils of grenadine, and watch the sunrise.",
+  "Don't stir it. Just add an orange slice and a straw.",
+  "A sunset you can drink. Cheers!"
+ ],
+ "engines": [
+  {
+   "engine": "edge",
+   "voice": "en-AU-WilliamMultilingualNeural",
+   "tag": "william"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "lines": [
+  "The Bay Breeze. The Aussie beach cocktail.",
+  "Fill a tall glass with ice.",
+  "Pour in forty-five mils of vodka,",
+  "ninety mils of cranberry juice,",
+  "and thirty mils of pineapple juice.",
+  "Give it a stir, and add a lime wedge and a straw.",
+  "Beach in a glass. Cheers!"
+ ],
+ "engines": [
+  {
+   "engine": "edge",
+   "voice": "en-AU-WilliamMultilingualNeural",
+   "tag": "william"
+  }
+ ]
+}

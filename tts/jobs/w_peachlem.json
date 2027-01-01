@@ -1,0 +1,19 @@
+{
+ "lines": [
+  "Peach lemonade. Aussie summer in peach form.",
+  "Fill a tall glass with ice.",
+  "Start with forty-five mils of peach purée,",
+  "twenty-five mils of lemon juice,",
+  "and fifteen mils of sugar syrup.",
+  "Top up with a hundred and twenty mils of chilled water.",
+  "Stir, then add a lemon wheel and a straw.",
+  "Sweet, fresh, and so easy. Cheers!"
+ ],
+ "engines": [
+  {
+   "engine": "edge",
+   "voice": "en-AU-WilliamMultilingualNeural",
+   "tag": "william"
+  }
+ ]
+}
